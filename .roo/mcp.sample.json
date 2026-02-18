@@ -1,0 +1,84 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "github-mcp",
+      "args": [
+        "stdio"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": ""
+      },
+      "alwaysAllow": [
+        "get_issue",
+        "list_issues",
+        "get_pull_request",
+        "list_pull_requests",
+        "get_file_contents",
+        "list_branches",
+        "get_commit",
+        "create_pull_request",
+        "update_pull_request",
+        "add_issue_comment",
+        "add_pull_request_review_comment_to_pending_review",
+        "create_pending_pull_request_review",
+        "submit_pending_pull_request_review",
+        "create_issue",
+        "update_issue",
+        "get_pull_request_diff",
+        "search_issues",
+        "get_issue_comments"
+      ]
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ],
+      "alwaysAllow": [
+        "resolve-library-id",
+        "get-library-docs"
+      ]
+    },
+    "ddg-search": {
+      "command": "uvx",
+      "args": [
+        "duckduckgo-mcp-server"
+      ],
+      "alwaysAllow": [
+        "search",
+        "fetch_content"
+      ]
+    },
+    "graphlit-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "graphlit-mcp-server"
+      ],
+      "env": {
+        "GRAPHLIT_ORGANIZATION_ID": "",
+        "GRAPHLIT_ENVIRONMENT_ID": "",
+        "GRAPHLIT_JWT_SECRET": ""
+      },
+      "alwaysAllow": [
+        "isFeedDone",
+        "webCrawl",
+        "queryContents",
+        "isContentDone",
+        "ingestUrl"
+      ]
+    },
+    "crunchbase": {
+      "command": "node",
+      "args": [
+        "/home/berry/mcp/crunchbase-mcp-server/build/index.js"
+      ],
+      "env": {
+        "CRUNCHBASE_API_KEY": ""
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
