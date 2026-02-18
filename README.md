@@ -1,6 +1,6 @@
-# Roo Code as a Firm Research Assistant
+# Roo Code Research Assistant Demo
 
-A demo repository showcasing how to use [Roo Code](https://github.com/RooVetGit/Roo-Code) as an AI-powered research assistant for firms.
+A demo repository showcasing how to use [Roo Code](https://github.com/RooVetGit/Roo-Code) to build a custom AI-powered research assistant.
 
 ## What is Roo Code?
 
@@ -49,10 +49,10 @@ The demo includes 5 MCP (Model Context Protocol) servers:
 
 ### Phase 3: Design Custom Research Agent Mode (Group Activity)
 
-**Objective**: Use Tarxan Mode Manager to create a purpose-built research agent
+**Objective**: Use Tarxan Mode Manager to create a custom research agent
 
 The group will decide together:
-- **Agent name and purpose** - What will this research agent specialize in?
+- **Agent name and purpose** - What will this research agent do?
 - **Research steps and workflow** - What deliberate process should it follow?
 - **MCP integration** - Which tools should it leverage and when?
 - **Output format** - What deliverables should it produce?
@@ -86,25 +86,6 @@ The group will:
 │   └── rules-{mode}/        # Mode-specific rules
 └── docs/                    # Generated documentation (TBD)
 ```
-
-## Available Custom Modes
-
-This demo includes the **Tarxan agent ecosystem**:
-
-| Mode | Description |
-|------|-------------|
-| 🪃 **Orchestrator** | Coordinates complex, multi-step projects |
-| 🧠 **Planning Agent** | Structured reasoning and task decomposition |
-| 🏗️ **Architect** | High-level system design with diagrams |
-| 📋 **Delegator** | Converts architecture into GitHub issues |
-| 🛠️ **Implementation Agent** | Writes code and unit tests |
-| 📝 **Documentation Agent** | Maintains project documentation |
-| 🔍 **Code Review Agent** | Reviews code quality |
-| 🔒 **Security Agent** | Identifies vulnerabilities |
-| ⚡ **Performance Agent** | Optimizes efficiency |
-| 🎭 **Mode Manager** | Creates and manages custom modes |
-
----
 
 ## Getting Started
 
