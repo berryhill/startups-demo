@@ -600,3 +600,57 @@ This addition ensures the Platform Agent stays aligned with new platform feature
 - Removed duplicated header directives that repeated branch warnings at the top of the prompt.
 - Removed redundant Git workflow and PR creation instructions that conflicted with orchestrator-only branch management.
 - Kept core implementation, testing responsibilities, and MCP usage guidance intact.
+
+## Mode Updates - 2026-02-19 (Research Assistant Mode)
+
+### tarxan-research-assistant (NEW)
+- **Purpose**: Competitive analysis and market research with structured report generation
+- **Key Features**:
+  - **Clarification Phase**: Always asks clarifying questions before starting research
+  - **Thorough Research**: Uses web search (ddg-search MCP) to find and analyze competitors
+  - **Structured Report Format**: Produces comprehensive competitive analysis reports following best practices from McKinsey, BCG, and industry standards
+  - **Competitor Deep-Dive**: Analyzes each competitor's products, pricing, positioning, strengths, and weaknesses
+  - **Comparison Matrices**: Creates visual comparison tables for easy analysis
+  - **Similarities & Differences**: Clearly identifies patterns across competitors and key differentiators
+  - **Market Gap Analysis**: Identifies unmet needs and market opportunities
+  - **Strategic Recommendations**: Provides actionable insights based on findings
+  - **Source Attribution**: ALWAYS includes comprehensive Sources section with full URLs
+  - **Competitor Website Links**: ALWAYS includes links to each competitor's website
+- **Report Structure**:
+  - Executive Summary
+  - Problem/Solution Overview
+  - Market Overview (size, trends, segments)
+  - Competitor Identification (Tier 1 Direct, Tier 2 Indirect, Tier 3 Emerging)
+  - Competitor Deep-Dive (individual profiles with website links)
+  - Competitive Comparison Matrix
+  - Similarities Across Competitors
+  - Key Differentiators
+  - Market Gaps & Opportunities
+  - Strategic Recommendations
+  - SWOT Analysis (optional)
+  - Sources (REQUIRED - with full URLs and access dates)
+- **Workflow**:
+  1. Ask clarifying questions about problem/solution, scope, and focus areas
+  2. Research competitors using web search
+  3. Analyze findings and identify patterns
+  4. Generate structured report with sources
+- **File Permissions**: Markdown files only
+- **MCP Usage**: Primary use of ddg-search for web research and content fetching
+
+### Files Created
+- `.roo/system-prompt-tarxan-research-assistant`: Comprehensive system prompt with workflow and report format
+- `.roo/rules-tarxan-research-assistant/01-research-principles.md`: Core research principles and standards
+- `.roo/rules-tarxan-research-assistant/02-tool-usage-guidelines.md`: Tool usage guidelines for research tasks
+- `.roo/rules-tarxan-research-assistant/03-mcp-tool-reference.md`: Detailed MCP tool reference with examples
+
+## Mode Updates - 2026-02-19 (Research Assistant Enhancements)
+
+### tarxan-research-assistant
+- **Output Directory**: All reports must be saved to `.reports/` directory
+- **TAM/SAM/SOM Analysis**: Added mandatory top-down market sizing analysis
+  - Total Addressable Market (TAM) - maximum global revenue opportunity
+  - Serviceable Addressable Market (SAM) - portion within geographic/regulatory reach
+  - Serviceable Obtainable Market (SOM) - realistic capture given competition
+- **Appendix: Glossary of Terms**: Added mandatory glossary section defining all technical/industry terms
+- **Enhanced MCP Documentation**: Added comprehensive MCP tool reference guide
+- **File Naming Convention**: `.reports/competitive-analysis-[topic]-[YYYY-MM-DD].md`
